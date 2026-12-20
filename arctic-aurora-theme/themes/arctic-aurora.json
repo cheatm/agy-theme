@@ -1,0 +1,57 @@
+{
+  "id": "arctic-aurora",
+  "label": "Arctic Aurora",
+  "mode": "dark",
+  "seeds": {
+    "background": "#080c13",
+    "foreground": "#cad4e0",
+    "primary": "#63c9b9",
+    "primaryForeground": "#081015",
+    "codeForeground": "#99d5e6",
+    "sidebar": "#06090f",
+    "card": "#101621",
+    "homeGlow": "#63c9b91f",
+    "border": "#c8d8ec14",
+    "cardBorder": "#c8d8ec1e",
+    "link": "#7fc2e6",
+    "success": "#6bc9a8",
+    "warning": "#dfb97c",
+    "error": "#e08291",
+    "sidebarStrong": "#05070c",
+    "cardStrong": "#151d2b",
+    "borderStrong": "#c8d8ec2a",
+    "cardBorderStrong": "#c8d8ec36"
+  },
+  "syntax": {
+    "comment": "#73859c",
+    "punctuation": "#8a9bb0",
+    "property": "#9bc6e2",
+    "deleted": "#e08291",
+    "inserted": "#6bc9a8",
+    "tag": "#d495a4",
+    "constant": "#d9b882",
+    "number": "#d9b882",
+    "string": "#77ccb1",
+    "attrName": "#9ed3c5",
+    "builtin": "#a8a3e0",
+    "operator": "#8fa5bf",
+    "variable": "#d2dce8",
+    "attrValue": "#77ccb1",
+    "keyword": "#b0a8e6",
+    "function": "#7ec0e6",
+    "className": "#e0c694",
+    "regex": "#6ec9d6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-aurora-curtain.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chat": {
+      "src": "assets/chat-top-bottom-frost.svg",
+      "rendering": "auto",
+      "opacity": 0.52
+    }
+  }
+}

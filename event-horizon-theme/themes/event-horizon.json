@@ -1,0 +1,52 @@
+{
+  "id": "event-horizon",
+  "label": "Event Horizon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1218",
+    "foreground": "#c8d1e0",
+    "primary": "#d8a472",
+    "primaryForeground": "#11141b",
+    "codeForeground": "#a6c8e8",
+    "sidebar": "#0c0f14",
+    "card": "#171b24",
+    "homeGlow": "#d8a4721f",
+    "border": "#c8d1e014",
+    "cardBorder": "#c8d1e01c",
+    "link": "#87b2dc",
+    "success": "#84b89c",
+    "warning": "#d9ad73",
+    "error": "#d47f88",
+    "sidebarStrong": "#090b10",
+    "cardStrong": "#1d222e",
+    "borderStrong": "#c8d1e028",
+    "cardBorderStrong": "#c8d1e032"
+  },
+  "syntax": {
+    "comment": "#6d7a91",
+    "punctuation": "#8794ab",
+    "property": "#9fc0de",
+    "deleted": "#d47f88",
+    "inserted": "#84b89c",
+    "tag": "#cf928a",
+    "constant": "#d4a276",
+    "number": "#d4a276",
+    "string": "#84b89c",
+    "attrName": "#cca982",
+    "builtin": "#a597cc",
+    "operator": "#96a3ba",
+    "variable": "#c8d1e0",
+    "attrValue": "#84b89c",
+    "keyword": "#b29fd6",
+    "function": "#8cb6df",
+    "className": "#deb480",
+    "regex": "#7eb8b8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-black-hole.jpg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
