@@ -20,20 +20,22 @@ A deep arctic-night dark theme featuring an animated photorealistic aurora borea
 - **Foreground / Primary / Code:** `#cad4e0` / `#63c9b9` / `#99d5e6`
 - **Wallpapers:** Home (`assets/home-aurora-curtain.svg`), Chat (`assets/chat-top-bottom-frost.svg`)
 
+### 3. Matrix Rain (`matrix-rain-theme`)
+An eye-friendly cool jade-emerald dark theme featuring multi-layer animated SVG digital rain on Home and a subtle, slow top-fading rain canopy on Chat (with `prefers-reduced-motion` support).
+
+- **Mode:** Dark
+- **Background / Sidebar / Card:** `#0a0b0d` / `#07080a` / `#131519`
+- **Foreground / Primary / Code:** `#cfd5dc` / `#52c48c` / `#8ee3b8`
+- **Wallpapers:** Home (`assets/home-matrix-rain.svg`), Chat (`assets/chat-matrix-canopy.svg`)
+
 ## Installation
 
-Copy (or symlink) the theme plugin directories you want into `~/.gemini/config/plugins/`:
+Copy the theme plugin directories you want into `~/.gemini/config/plugins/`:
 
 ```bash
 cp -R event-horizon-theme ~/.gemini/config/plugins/
 cp -R arctic-aurora-theme ~/.gemini/config/plugins/
+cp -R matrix-rain-theme ~/.gemini/config/plugins/
 ```
 
-Or link them directly from this repository so future updates stay in sync:
-
-```bash
-ln -s "$(pwd)/event-horizon-theme" ~/.gemini/config/plugins/event-horizon-theme
-ln -s "$(pwd)/arctic-aurora-theme" ~/.gemini/config/plugins/arctic-aurora-theme
-```
-
-Then open **Settings > Appearance > Preset** (or the plugin's page under **Customizations**) and click **Apply** on **Event Horizon** or **Arctic Aurora**.
+Then open **Settings > Appearance > Preset** (or the plugin's page under **Customizations**) and click **Apply** on **Event Horizon**, **Arctic Aurora**, or **Matrix Rain**.
