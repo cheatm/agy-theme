@@ -4,10 +4,10 @@
   "mode": "dark",
   "seeds": {
     "background": "#080c13",
-    "foreground": "#cad4e0",
+    "foreground": "#c6cfd4",
     "primary": "#63c9b9",
     "primaryForeground": "#081015",
-    "codeForeground": "#99d5e6",
+    "codeForeground": "#7c95d6",
     "sidebar": "#06090f",
     "card": "#101621",
     "homeGlow": "#63c9b91f",
@@ -23,8 +23,8 @@
     "cardBorderStrong": "#c8d8ec36"
   },
   "syntax": {
-    "comment": "#73859c",
-    "punctuation": "#8a9bb0",
+    "comment": "#798591",
+    "punctuation": "#8e99a4",
     "property": "#9bc6e2",
     "deleted": "#e08291",
     "inserted": "#6bc9a8",
@@ -35,7 +35,7 @@
     "attrName": "#9ed3c5",
     "builtin": "#a8a3e0",
     "operator": "#8fa5bf",
-    "variable": "#d2dce8",
+    "variable": "#c6cfd4",
     "attrValue": "#77ccb1",
     "keyword": "#b0a8e6",
     "function": "#7ec0e6",

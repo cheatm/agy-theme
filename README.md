@@ -5,11 +5,11 @@ Custom dark UI theme plugins for Antigravity.
 ## Included Themes
 
 ### 1. Event Horizon (`event-horizon-theme`)
-A calm, eye-friendly dark cosmic theme featuring a photorealistic black hole Home wallpaper, clean solid deep-space Chat view, and a harmonious low-saturation starry-sky syntax palette.
+A Vesper-inspired dark cosmic theme featuring a photorealistic black hole Home wallpaper, clean solid carbon-charcoal Chat view, and pale champagne-gold highlights paired with moonlit slate-blue accents.
 
 - **Mode:** Dark
-- **Background / Sidebar / Card:** `#0f1218` / `#0c0f14` / `#171b24`
-- **Foreground / Primary / Code:** `#c8d1e0` / `#d8a472` / `#a6c8e8`
+- **Background / Sidebar / Card:** `#101012` / `#0c0c0e` / `#17171a`
+- **Foreground / Primary / Secondary / Code:** `#d4d4d8` / `#e5cfa5` / `#8fb3d4` / `#e5cfa5`
 - **Wallpapers:** Home (`assets/home-black-hole.jpg`)
 
 ### 2. Arctic Aurora (`arctic-aurora-theme`)
@@ -17,7 +17,7 @@ A deep arctic-night dark theme featuring an animated photorealistic aurora borea
 
 - **Mode:** Dark
 - **Background / Sidebar / Card:** `#080c13` / `#06090f` / `#101621`
-- **Foreground / Primary / Code:** `#cad4e0` / `#63c9b9` / `#99d5e6`
+- **Foreground / Primary / Code:** `#c6cfd4` / `#63c9b9` / `#7c95d6`
 - **Wallpapers:** Home (`assets/home-aurora-curtain.svg`), Chat (`assets/chat-top-bottom-frost.svg`)
 
 ### 3. Matrix Rain (`matrix-rain-theme`)
@@ -25,7 +25,7 @@ An eye-friendly cool jade-emerald dark theme featuring multi-layer animated SVG 
 
 - **Mode:** Dark
 - **Background / Sidebar / Card:** `#0a0b0d` / `#07080a` / `#131519`
-- **Foreground / Primary / Code:** `#cfd5dc` / `#52c48c` / `#8ee3b8`
+- **Foreground / Primary / Code:** `#cfd5dc` / `#52c48c` / `#5c9c7d`
 - **Wallpapers:** Home (`assets/home-matrix-rain.svg`), Chat (`assets/chat-matrix-canopy.svg`)
 
 ## Installation
